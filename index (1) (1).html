@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Mishii ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+  margin:0;
+  font-family: 'Segoe UI', 'Apple Color Emoji', 'Segoe UI Emoji', 'NotoColorEmoji', sans-serif;
+  background: linear-gradient(135deg,#fff5f7,#ffe3ec);
+  overflow-x:hidden;
+  text-align:center;
+  position: relative;
+  color:#444;
+}
+
+h1{
+  color:#ff4d88;
+  font-size:36px;
+  margin-top:20px;
+}
+
+.slide{
+  display:none;
+  padding:40px 20px;
+  min-height:100vh;
+  animation: fade 0.8s ease;
+}
+
+.active{
+  display:block;
+}
+
+@keyframes fade{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+.slide img{
+  width:90%;
+  max-width:400px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.15);
+  margin:20px 0;
+}
+
+p{
+  font-size:18px;
+  line-height:1.7;
+  font-weight:500;
+}
+
+button{
+  padding:12px 30px;
+  border:none;
+  border-radius:30px;
+  background:#ff4d88;
+  color:white;
+  font-size:16px;
+  margin:10px 5px;
+  cursor:pointer;
+  box-shadow:0 5px 15px rgba(255,77,136,0.4);
+  transition:0.3s;
+}
+
+button:hover{transform:scale(1.05);}
+
+.gif-section{
+  margin-top:30px;
+  padding-bottom:40px;
+}
+
+.gif-row{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:15px;
+}
+
+.gif-row img{
+  width:45%;
+  max-width:180px;
+  border-radius:15px;
+}
+
+.footer{
+  color:#ff4d88;
+  font-size:18px;
+  margin-top:10px;
+}
+
+.choice-msg{
+  color:#ff4d88;
+  font-size:20px;
+  margin-top:15px;
+  font-weight:600;
+}
+</style>
+</head>
+<body>
+
+<h1>Happy Valentine’s Day Bubooo 😚🤍</h1>
+
+<!-- COVER: Opening Surprise -->
+<div id="cover" class="active">
+  <p>Do you want a special surprise? 💝</p>
+  <button onclick="startSlides('yes')">YES 🤍</button>
+  <button onclick="startSlides('no')">NO 😏</button>
+  <div class="choice-msg" id="cover-msg" style="display:none;"></div>
+</div>
+
+<!-- REAL SLIDES -->
+<div class="slide">
+  <img src="photo1.jpg">
+  <p>Mai bohot grateful hu mishii Tu meri gf haii...<br>mishii I laveee youuuuu muchh moree...<br>Tu jitnaa sochti nhi hogii usse jyaada love youuuuu maii tujheee sachii 🤍</p>
+  <button onclick="nextSlide()">Next ❤️</button>
+</div>
+
+<div class="slide">
+  <img src="photo2.jpg">
+  <p>Mujhee teree sathh bohot acha lagtaa haii..<br>Mujhee apnaa sath me ganne kaa juice pina psnd haii...<br>Devils delight khana psnd haii...<br>Tujhe hug karna psnd haii...<br>Tujhe kiss karne me toh bohot maza aataa haii 😌</p>
+  <button onclick="nextSlide()">Next ❤️</button>
+</div>
+
+<div class="slide">
+  <img src="photo3.jpg">
+  <p>Mai tujhe leke serious huu mishii<br>Mujhe tere saath pura life bitana haii.<br>Mujhe chahiye ki apann bohot jyaada comfortable rahe ek dusre ke saath...<br>Bohot saari mastii kareee future me aur abhii bhiii 🤍</p>
+  <button onclick="nextSlide()">Next ❤️</button>
+</div>
+
+<div class="slide">
+  <img src="photo4.jpg">
+  <p>Woo saath me twerk karne wala idea achaa haii wo bhii karengeee 😭<br>Mujhee teraa har chiz psndddd haii chahe wo achaa ho yaa buraa...<br>Tera gussa... Tera hasnaa...<br>Tera mujhse naraz honaa... tera mujhhpe hak jatana...</p>
+  <button onclick="nextSlide()">Next ❤️</button>
+</div>
+
+<div class="slide">
+  <img src="photo5.jpg">
+  <p>Tu mujhe jab tere bache ki tarah treat karti h woo sab....<br><br>Wo video tha naa "things of my gf I would fall for"...<br>Usmee jo joo thaa wo sab bhii psndd haiiii bohott 🤣😏✨<br><br>Kaleshh huaa tha apna bada wala 🤣❤<br>..</p>
+  <button onclick="nextSlide()">Next ❤️</button>
+</div>
+
+<div class="slide">
+  <p>Mere saath reh le yaar hamesha ke liye plss...<br>Pura life tere sath matching underwear pehen lungaa 🤣<br>Mast shaadi karke babieess banayengee...<br>Do kaa bola thaa naa tunee do kyaa kam padenge toh...<br>Pura cricket team banadengee apnaa 😭❤️</p>
+  <p>Do you want a special surprise? 💝</p>
+  <button onclick="showChoice('yes')">YES 🤍</button>
+  <button onclick="showChoice('no')">NO 😏</button>
+  <div class="choice-msg" id="choice-msg" style="display:none;"></div>
+  <button onclick="nextSlide()">Next ❤️</button>
+</div>
+
+<div class="slide">
+  <div class="gif-section">
+    <img src="love.gif">
+    <div class="footer">a gift from me to you</div>
+
+    <div class="gif-row">
+      <img src="love1.gif">
+      <img src="love2.gif">
+    </div>
+    <div class="footer">this is us with our cute bum bums</div>
+  </div>
+</div>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let current = 0;
+
+// Start slides from YES
+function startSlides(choice){
+  if(choice === 'no'){
+    let msg = document.getElementById("cover-msg");
+    msg.style.display = "block";
+    msg.innerHTML = "Kyaa no? Yes click kar! 😏💕";
+    return;
+  }
+  document.getElementById('cover').style.display = "none"; // hide cover
+  slides[0].classList.add('active'); // show first real slide
+  current = 0;
+}
+
+// Next button
+function nextSlide(){
+  slides[current].classList.remove('active');
+  current++;
+  if(current >= slides.length){
+    current = slides.length -1;
+  }
+  slides[current].classList.add('active');
+}
+
+// Surprise YES/NO inside slides
+function showChoice(choice){
+  let msg = document.getElementById("choice-msg");
+  msg.style.display = "block";
+  if(choice === 'no'){
+    msg.innerHTML = "Kyaa no? Yes click kar! 😏💕";
+  } else {
+    msg.innerHTML = "Yay! 💖 Hope you like it 😌";
+  }
+  window.scrollTo({top:msg.offsetTop-50, behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
